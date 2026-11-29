@@ -408,9 +408,9 @@
   {
     "url": "https://github.com/adampielak/nuclei-templates",
     "name": "adampielak__nuclei-templates",
-    "revision": "a2a4860b5ebcb64f7bd75a0891d6ec54587aeb47",
+    "revision": "fb5c1b7b532303dc3978e8f69b84d1e2d11276ba",
     "complete": true,
-    "updated_at": "2026-11-28T11:43:47.018792207Z"
+    "updated_at": "2026-11-29T11:54:55.346671105Z"
   },
   {
     "url": "https://github.com/aels/CVE-2022-37042",
@@ -877,9 +877,9 @@
   {
     "url": "https://github.com/projectdiscovery/nuclei-templates",
     "name": "projectdiscovery__nuclei-templates",
-    "revision": "5fec6044b29d5b765d6d33242946e0aebf464a63",
+    "revision": "12a61fdee2d53a14af97bf051c8bd42f4df2167d",
     "complete": true,
-    "updated_at": "2026-11-28T11:42:54.785606974Z"
+    "updated_at": "2026-11-29T11:54:18.500238927Z"
   },
   {
     "url": "https://github.com/ptyspawnbinbash/template-enhancer",
@@ -1108,9 +1108,9 @@
   {
     "url": "https://github.com/topscoder/nuclei-wordfence-cve",
     "name": "topscoder__nuclei-wordfence-cve",
-    "revision": "e54d492297c439fda516be3a24a31928471bed2b",
+    "revision": "8e49ad9cbb7e1b27b10170f51bbd7bf9326e3aba",
     "complete": true,
-    "updated_at": "2026-11-28T11:44:05.852058728Z"
+    "updated_at": "2026-11-29T11:55:10.025818335Z"
   },
   {
     "url": "https://github.com/topscoder/nuclei-zero-day",
