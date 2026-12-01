@@ -149,9 +149,9 @@
   {
     "url": "https://github.com/Elsfa7-110/mynuclei-templates",
     "name": "Elsfa7-110__mynuclei-templates",
-    "revision": "3e0ca285b38af2a2491fc6dc3f5eaf80dd78bf0b",
+    "revision": "1a92b6d1c372e8dd129a174d9fbfc956d8b39734",
     "complete": true,
-    "updated_at": "2026-10-13T13:12:38.779264064Z"
+    "updated_at": "2026-12-01T21:00:51.768032322Z"
   },
   {
     "url": "https://github.com/EslamMonex/subdomain-takeover",
@@ -408,9 +408,9 @@
   {
     "url": "https://github.com/adampielak/nuclei-templates",
     "name": "adampielak__nuclei-templates",
-    "revision": "bbe3fdcbb2d3668ab346286cc3669179bf74e0b2",
+    "revision": "f0334624280513fffe923832fd079ba004e78d2a",
     "complete": true,
-    "updated_at": "2026-11-30T13:34:42.649878946Z"
+    "updated_at": "2026-12-01T21:00:50.504867043Z"
   },
   {
     "url": "https://github.com/aels/CVE-2022-37042",
@@ -877,9 +877,9 @@
   {
     "url": "https://github.com/projectdiscovery/nuclei-templates",
     "name": "projectdiscovery__nuclei-templates",
-    "revision": "c0c540e69abb059eaaa8799c0cd1b2f6cc75a247",
+    "revision": "d62dd1bb41481d044defc0ba9224d8bb238bcbdd",
     "complete": true,
-    "updated_at": "2026-11-30T13:33:42.307106056Z"
+    "updated_at": "2026-12-01T20:59:43.755040328Z"
   },
   {
     "url": "https://github.com/ptyspawnbinbash/template-enhancer",
