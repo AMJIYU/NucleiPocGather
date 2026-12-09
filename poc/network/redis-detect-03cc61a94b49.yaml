@@ -1,0 +1,36 @@
+id: redis-detect
+
+info:
+  name: Redis Service - Detect
+  author: pussycat0x
+  severity: info
+  description: Redis service was detected.
+  classification:
+    cvss-metrics: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N
+    cwe-id: CWE-200
+  metadata:
+    verified: true
+    max-request: 2
+    shodan-query: product:"redis"
+    fofa-query: protocol="redis"
+    product: redis
+    vendor: redis
+  tags: network,redis,detect,detection,tcp,discovery
+tcp:
+  - inputs:
+      - data: "*1\r\n$4\r\ninfo\r\n"
+
+    host:
+      - "{{Hostname}}"
+      - "tls://{{Hostname}}"
+    port: 6379,6380
+    read-size: 1024
+
+    matchers:
+      - type: word
+        words:
+          - "DENIED Redis"
+          - "CONFIG REWRITE"
+          - "NOAUTH Authentication"
+        condition: or
+# digest: 4a0a00473045022011aa5ca92aa1b4ccd1bd6bee38cbf3f797ce409dfd2b730c1575ccc3e64f0e300221008bf478331c96f7df735b248a8ebe63f63f3dbb230bcee19aae67213a0cceed77:922c64590222798bb761d5b6d8e72950

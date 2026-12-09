@@ -1,0 +1,44 @@
+id: api-openai
+
+info:
+  name: OpenAI API Test
+  author: geeknik
+  severity: info
+  reference:
+    - https://platform.openai.com/docs/api-reference/models/list
+    - https://platform.openai.com/docs/deprecations
+  metadata:
+    verified: true
+    max-request: 1
+  tags: token-spray,openai,ai
+
+self-contained: true
+
+http:
+  - method: GET
+    path:
+      - "https://api.openai.com/v1/models"
+
+    headers:
+      Authorization: Bearer {{token}}
+
+    matchers-condition: and
+    matchers:
+      - type: word
+        part: body
+        words:
+          - '"owned_by"'
+
+      - type: word
+        part: body
+        words:
+          - 'invalid_request_error'
+          - 'Incorrect API key'
+          - 'invalid_api_key'
+        condition: or
+        negative: true
+
+      - type: status
+        status:
+          - 200
+# digest: 490a00463044022012fc0a6fed9c28ecebddff0dfcdbb7cf36f2d7c6cbc065c29aac57dc7e81db27022046b066b60b38ce8cc4c0c39b81f57c1dde3992b8aad41ef698d8d0d0df2ea72c:922c64590222798bb761d5b6d8e72950

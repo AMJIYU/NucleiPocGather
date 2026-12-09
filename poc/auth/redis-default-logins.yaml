@@ -1,0 +1,46 @@
+id: redis-default-logins
+
+info:
+  name: Redis - Default Logins
+  author: tarunKoyalwar
+  severity: high
+  description: |
+    Redis service was accessed with easily guessed credentials.
+  metadata:
+    max-request: 6
+    shodan-query: product:"redis"
+    fofa-query: protocol="redis"
+    product: redis
+    vendor: redis
+  tags: js,redis,default-login,network,vuln
+
+javascript:
+  - pre-condition: |
+      isPortOpen(Host,Port)
+    code: |
+      var m = require("nuclei/redis");
+      m.GetServerInfoAuth(Host,Port,Password);
+    args:
+      Host: "{{Host}}"
+      Port: "6379"
+      Password: "{{passwords}}"
+    payloads:
+      passwords:
+        - ""
+        - root
+        - password
+        - admin
+        - iamadmin
+    stop-at-first-match: true
+
+    matchers-condition: and
+    matchers:
+      - type: word
+        words:
+          - "redis_version"
+
+      - type: word
+        negative: true
+        words:
+          - "redis_mode:sentinel"
+# digest: 4a0a00473045022100cacde0cfa90832f938298ee2212bf6a760848cd0c2c4a2c4209eb556184855570220056d660bb77f24bbb0ca53558a2655022cfa5329091717d1e03e4736c442dc46:922c64590222798bb761d5b6d8e72950

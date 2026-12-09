@@ -1,0 +1,45 @@
+id: redis-info
+
+info:
+  name: Redis Info - Detect
+  author: DhiyaneshDK
+  severity: info
+  description: |
+    Retrieves information (such as version number and architecture) from a Redis key-value store.
+  reference:
+    - https://nmap.org/nsedoc/scripts/redis-info.html
+  metadata:
+    max-request: 1
+    shodan-query: product:"redis"
+    fofa-query: protocol="redis"
+    product: redis
+    vendor: redis
+  tags: js,redis,network,enum,discovery
+
+javascript:
+  - pre-condition: |
+      isPortOpen(Host,Port);
+    code: |
+      const redis = require('nuclei/redis');
+      const info = redis.GetServerInfo(Host,Port);
+      Export(info);
+
+    args:
+      Host: "{{Host}}"
+      Port: "6379"
+
+    extractors:
+      - type: regex
+        part: response
+        regex:
+          - redis_version:(\d+\.\d+\.\d+)
+          - os:(.*?)\\r\\n
+          - arch_bits:(\d+)\s+bits
+          - process_id:(\d+)
+          - used_cpu_sys:(\d+\.\d+)
+          - used_cpu_user:(\d+\.\d+)
+          - connected_clients:(\d+)
+          - connected_slaves:(\d+)
+          - used_memory_human:(\d+\.\d+[KMGTPEZY]?)
+          - role:(\w+)
+# digest: 490a00463044021f4c4be18cd389cca4ed92322673fcf9c95fde59eed8ad392461fbf60e4564e2022100f7ecc0652752d17afbe968dc48875e737112984dd17e8b1f86752bcd9d7bbe75:922c64590222798bb761d5b6d8e72950
