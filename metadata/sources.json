@@ -877,9 +877,9 @@
   {
     "url": "https://github.com/projectdiscovery/nuclei-templates",
     "name": "projectdiscovery__nuclei-templates",
-    "revision": "a0f3526749d12773a24764b14c1697165d896390",
+    "revision": "e52524ebccaa46ee5007e33a3f9b8f61e9f4448f",
     "complete": true,
-    "updated_at": "2026-12-11T19:28:47.456708527Z"
+    "updated_at": "2026-12-12T18:06:26.252038169Z"
   },
   {
     "url": "https://github.com/ptyspawnbinbash/template-enhancer",
@@ -1108,9 +1108,9 @@
   {
     "url": "https://github.com/topscoder/nuclei-wordfence-cve",
     "name": "topscoder__nuclei-wordfence-cve",
-    "revision": "077ebf431343061320a197ca716c5cde76bdd9cb",
+    "revision": "d381cb89ef9f101479f6d86360c94dd9046dab20",
     "complete": true,
-    "updated_at": "2026-12-11T19:29:36.909640309Z"
+    "updated_at": "2026-12-12T18:06:59.973772739Z"
   },
   {
     "url": "https://github.com/topscoder/nuclei-zero-day",
