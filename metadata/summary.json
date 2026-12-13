@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-12T18:08:22.680718868Z",
-  "total": 713875,
-  "compatible": 623162,
+  "generated_at": "2026-12-13T17:36:22.389344869Z",
+  "total": 713887,
+  "compatible": 623174,
   "incompatible": 90713,
   "duplicates": 293765,
   "categories": {
     "api": 15480,
-    "auth": 279165,
+    "auth": 279177,
     "cloud": 10247,
     "cnvd": 1517,
     "container": 1869,
-    "cve": 342707,
+    "cve": 342719,
     "detect": 65599,
-    "exposure": 63027,
+    "exposure": 63028,
     "fuzz": 1234,
     "java": 9115,
     "lfi": 33688,
@@ -22,8 +22,8 @@
     "rce": 55734,
     "sqli": 9004,
     "ssrf": 4216,
-    "upload": 20057,
-    "wordpress": 406586,
+    "upload": 20060,
+    "wordpress": 406597,
     "xss": 30694,
     "xxe": 1005
   },
@@ -32,10 +32,10 @@
     "yaml_or_structure": 20831
   },
   "severities": {
-    "critical": 69028,
-    "high": 141634,
+    "critical": 69030,
+    "high": 141636,
     "info": 74885,
-    "low": 140846,
+    "low": 140854,
     "medium": 196099,
     "unknown": 670
   }
