@@ -1,0 +1,47 @@
+id: postgres-default-logins
+
+info:
+  name: Postgres - Default Logins
+  author: Ice3man
+  severity: high
+  description: |
+    Postgres service was accessed with easily guessed credentials.
+  metadata:
+    max-request: 9
+    vendor: postgresql
+    product: postgresql
+    shodan-query: port:5432
+  tags: js,postgresql,default-login,network,vuln
+
+javascript:
+  - pre-condition: |
+      var m = require("nuclei/postgres");
+      var c = new m.PGClient();
+      c.IsPostgres(Host, Port);
+    code: |
+      var m = require("nuclei/postgres");
+      var c = new m.PGClient();
+      c.Connect(Host, Port, User, Pass);
+    args:
+      Host: "{{Host}}"
+      Port: "5432"
+      User: "{{usernames}}"
+      Pass: "{{passwords}}"
+    attack: clusterbomb
+    payloads:
+      usernames:
+        - "postgres"
+        - "admin"
+      passwords:
+        - "password"
+        - "secret"
+        - "admin"
+        - "postgres"
+    stop-at-first-match: true
+    matchers:
+      - type: dsl
+        dsl:
+          - "response == true"
+          - "success == true"
+        condition: and
+# digest: 4b0a00483046022100b81903a0a339bd190ecb8ea1c4f6e0d01c22e3ea1b3d5f0898f488ac7abf2dab022100ee563b66b1cd52d41ac4910453bbd9f8df4c517b4ab31e48f79bd185e8777273:922c64590222798bb761d5b6d8e72950
