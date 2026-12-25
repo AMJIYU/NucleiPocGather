@@ -1,0 +1,68 @@
+id: sns-public-subscribe-access
+
+info:
+  name: Public Subscription Access of SNS Topics via Policy
+  author: Ritesh_Gohil(#L4stPL4Y3R)
+  severity: high
+  description: |
+    This template checks if Amazon SNS topics are configured to allow public subscription access via topic policies.
+  reference:
+    - https://docs.aws.amazon.com/sns/latest/api/API_GetTopicAttributes.html
+  tags: cloud,devops,aws,amazon,sns,aws-cloud-config
+
+flow: |
+  code(1)
+  for (let topicArn of iterate(template.topics)) {
+    set("topicArn", topicArn)
+    code(2)
+  }
+
+self-contained: true
+code:
+  - engine:
+      - sh
+      - bash
+    source: |
+      aws sns list-topics --query 'Topics[*].TopicArn'
+
+    extractors:
+      - type: json
+        internal: true
+        name: topics
+        json:
+          - '.[]'
+
+  - engine:
+      - sh
+      - bash
+    source: |
+      aws sns get-topic-attributes --topic-arn $topicArn --query Attributes.Policy --output text
+
+    matchers-condition: and
+    matchers:
+      - type: word
+        part: body
+        words:
+          - '"Effect":"Allow"'
+
+      - type: word
+        part: body
+        words:
+          - '"Principal":{"AWS":"*"}'
+
+      - type: word
+        part: body
+        words:
+          - '"Action":"SNS:Subscribe"'
+
+      - type: regex
+        part: body
+        negative: true
+        regex:
+          - '"Condition"'
+
+    extractors:
+      - type: dsl
+        dsl:
+          - '"The SNS topic " + topicArn + " allows public subscription via Policy"'
+# digest: 4a0a0047304502210099aba1d1abbf155c11c2cfefb8bf7a2eae506163bc142f17fc2666e21bcc9cdd022025f585c5726960bd08b04b8a2ce33af4efe05b8a79fa054fe9087ad3e9127c72:922c64590222798bb761d5b6d8e72950
