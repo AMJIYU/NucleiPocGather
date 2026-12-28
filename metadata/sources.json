@@ -408,9 +408,9 @@
   {
     "url": "https://github.com/adampielak/nuclei-templates",
     "name": "adampielak__nuclei-templates",
-    "revision": "780d3e801a37042c74cb204b68ab804eb6992720",
+    "revision": "8cb20de3f4b691dc0be41fbfcb7dbd3c7abeaa0b",
     "complete": true,
-    "updated_at": "2026-12-27T10:14:40.376684881Z"
+    "updated_at": "2026-12-28T11:23:32.560447059Z"
   },
   {
     "url": "https://github.com/aels/CVE-2022-37042",
@@ -548,9 +548,9 @@
   {
     "url": "https://github.com/daffainfo/my-nuclei-templates",
     "name": "daffainfo__my-nuclei-templates",
-    "revision": "0a02449d89f412cd73132df4a45fa955a82ea2ff",
+    "revision": "77b48e11084a026de8f9f129cfff826ff90f4c28",
     "complete": true,
-    "updated_at": "2026-12-21T10:31:05.787817654Z"
+    "updated_at": "2026-12-28T11:22:45.51182759Z"
   },
   {
     "url": "https://github.com/damon-sec/Nuclei-templates-Collection",
@@ -597,9 +597,9 @@
   {
     "url": "https://github.com/edoardottt/missing-cve-nuclei-templates",
     "name": "edoardottt__missing-cve-nuclei-templates",
-    "revision": "52828031b1f412657a94993a40d1ca36f75ab051",
+    "revision": "4549b759acd92d28fc4b0e5f9cb164aef9ef3729",
     "complete": true,
-    "updated_at": "2026-12-21T10:32:09.104034615Z"
+    "updated_at": "2026-12-28T11:23:51.907336309Z"
   },
   {
     "url": "https://github.com/ekinsb/Nuclei-Templates",
@@ -877,9 +877,9 @@
   {
     "url": "https://github.com/projectdiscovery/nuclei-templates",
     "name": "projectdiscovery__nuclei-templates",
-    "revision": "7d56adf81c64cc2473d828efbbf728b926667db1",
+    "revision": "243ea17f97aa656d40c34fa04639e72f3d44466f",
     "complete": true,
-    "updated_at": "2026-12-27T10:13:54.912287967Z"
+    "updated_at": "2026-12-28T11:22:38.577458162Z"
   },
   {
     "url": "https://github.com/ptyspawnbinbash/template-enhancer",
