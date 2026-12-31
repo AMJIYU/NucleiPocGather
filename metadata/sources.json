@@ -408,9 +408,9 @@
   {
     "url": "https://github.com/adampielak/nuclei-templates",
     "name": "adampielak__nuclei-templates",
-    "revision": "624c915d2958a316863c6aec6cdf8afd7b4fe55e",
+    "revision": "c5afea748db8c34913d12945d16e8d630a70aadd",
     "complete": true,
-    "updated_at": "2026-12-30T10:42:57.289652547Z"
+    "updated_at": "2026-12-31T10:50:17.195658856Z"
   },
   {
     "url": "https://github.com/aels/CVE-2022-37042",
@@ -877,9 +877,9 @@
   {
     "url": "https://github.com/projectdiscovery/nuclei-templates",
     "name": "projectdiscovery__nuclei-templates",
-    "revision": "83c103e4d418bc85dbb91d9274e33b9ebd24cab1",
+    "revision": "8a6c3a6bee5498556e962bc8e4f61478a2d6ef99",
     "complete": true,
-    "updated_at": "2026-12-30T10:42:08.745870356Z"
+    "updated_at": "2026-12-31T10:49:14.664779718Z"
   },
   {
     "url": "https://github.com/ptyspawnbinbash/template-enhancer",
