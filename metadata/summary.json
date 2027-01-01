@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T10:52:28.208270155Z",
+  "generated_at": "2027-01-01T11:04:00.454923033Z",
   "total": 717265,
   "compatible": 626515,
   "incompatible": 90750,
-  "duplicates": 295786,
+  "duplicates": 295736,
   "categories": {
     "api": 15577,
     "auth": 282082,
